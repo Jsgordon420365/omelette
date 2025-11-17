@@ -1,0 +1,13 @@
+{
+  "name": "hello-cli",
+  "version": "1.0.0",
+  "description": "A hello command with autocomplete",
+  "bin": {
+    "deploy": "./index.js",
+    "quick": "./filehelper-example.js"
+  },
+  "dependencies": {
+    "omelette": "^0.4.0"
+  }
+}
+
